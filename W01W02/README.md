@@ -2,6 +2,8 @@
 
 - 學會使用 vs Code 複製儲存庫至本機端
 - 完成第一支Python程式W01 | GitHub x Vs Cod
+- ![Uploading image.png…]()
+
 ## 第二周作品名稱：Class Score Analyzer
 - 我要解決的是如何快速分析成績
 - 我使用到了Python的串列 (List)以及內建工具像是max()、sum()、len()等等
